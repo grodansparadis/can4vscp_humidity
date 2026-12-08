@@ -8,7 +8,7 @@
 // Return   : none                                                           //
 //                                                                           //
 //                                                                           //
-// ***** To measure and caluculate SHT75 temp & real RH *****                //
+// ***** To measure and calculate SHT75 temp & real RH *****                //
 //                                                                           //
 // Function : sht_rd (temp, truehumid)                                       //
 // Return   : temperature & true humidity in float values                    //
